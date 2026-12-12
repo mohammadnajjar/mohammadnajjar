@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Mohammad Najjar</h1>
 <h3 align="center">Solution Architect · Technical Lead · Full-Stack Engineer · Enterprise Integration · AI-first · GCC 🚀</h3>
+<p align="center"><a href="https://mohammadnajjar.com/">mohammadnajjar.com</a> · <a href="https://mohammadnajjar.com/ar/">محمد نجار</a> · <a href="https://web-development.ae/">web-development.ae</a> · <a href="https://mohammadnajjar.com/blog/">Blog</a></p>
 
 ---
 
@@ -100,6 +101,8 @@ Real Estate OS, Clinic OS and Agency OS share a **Laravel + Livewire + PostgreSQ
 
 ## 🌐 Socials
 
+[![Website](https://img.shields.io/badge/Website-mohammadnajjar.com-111?logo=googlechrome&logoColor=white)](https://mohammadnajjar.com/)
+[![Arabic site](https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-web--development.ae-111?logo=googlechrome&logoColor=white)](https://web-development.ae/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mglnaj)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/mglnaj)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammadnajjamgl@gmail.com)
